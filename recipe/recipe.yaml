@@ -1,5 +1,5 @@
 context:
-  version: "0.40.11"
+  version: "0.41.0"
 
 package:
   name: buildpacks
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/buildpacks/pack/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 3ec25f07ef7204911864a004cc5fa5bdf2ad523b422bc3a2e21695b2124a8238
+  sha256: 7a53847f05a94956ef9b71b32cb366350fc61ac4d3e1063f7b58053a41b6a8b4
 
 build:
   number: 0
